@@ -1,0 +1,7 @@
+# INTRODUCTION
+
+AutoISF is designed for advanced users with a profound understanding of AAPS, who have fine-tuned the system to achieve a Time in Range (TIR) of approximately 90% or higher. For those ambitious users seeking further improvement, the methods outlined in this document can prove highly beneficial.
+
+This documentation delineates the automatic adaptation of Insulin Sensitivity Factor (ISF) and provides concise explanations of the weighting factors required to tailor it to individual needs. Comprehensive guides addressing specific scenarios and examples, including outcomes in full loop mode without user-inputted carb or insulin data, will be provided in subsequent documents. Additionally, alternative methods for scaling, activating, or deactivating SMBs are discussed, along with strategies for managing mild to intensive physical activity.
+
+The adaptation of ISF is grounded in understanding unique glucose behavior, resulting in an adaptation factor similar to the Autosense factor. Notably, only ISF is adjusted, leaving other settings unchanged. AutoISF demonstrates rapid responsiveness, analyzing scenarios over the past 10-30 minutes. This agility allows AutoISF to react promptly to issues or recoveries, in contrast to Autosense, which may induce hypoglycemia due to delayed reactions even after returning to the target. Although both can coexist mathematically, disabling Autosense has been a practical choice to avoid such situations.

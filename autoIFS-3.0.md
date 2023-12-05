@@ -25,7 +25,5 @@ Currently, alternative methods for determining glucose acceleration based on the
 **As a Libre user, you have three alternatives:**
 
 1. AAPS can retrieve values from xDrip+, where you can smooth and reduce the 1-minute data to 5-minute data before sending it to AAPS.
-
 2. Stick to the 5-minute mode in your Libre setup, if possible.
-
 3. AAPS can obtain values from Juggluco every minute, but it will use only the 5-minute subset for looping and parabola fitting.

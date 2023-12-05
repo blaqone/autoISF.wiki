@@ -5,7 +5,7 @@ For changes in variables like glucose or delta to occur, there must first be an 
 
 Once the formula for the parabola is known, determining the acceleration becomes straightforward. In cases where the fit has poor correlation, indicating significant deviation from glucose readings, there is no contribution from acceleration, and `acce_ISF` = 1.
 
-Otherwise, acce_ISF is calculated as follows:
+Otherwise, `acce_ISF` is calculated as follows:
 
 ```
 acce_ISF = 1 + acce_weight * fit_share * cap_weight * acceleration

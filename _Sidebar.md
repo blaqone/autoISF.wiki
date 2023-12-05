@@ -1,10 +1,9 @@
 **autoIFS 3.0 Quick User Guide**
 
-0. Disclamer
-1. Preface
-2. Introduction
-3. acce_ISF 
-4. bg_ISF 
+0. Disclamer & Preface
+1. Introduction
+2. acce_ISF 
+3. bg_ISF 
 5. pp_ISF and delta_ISF 
 6. dura_ISF 
 7. Combination

@@ -3,6 +3,7 @@
 ### DISCLAMER 
 I am not a medically trained professional, and the methods I present here are derived solely from trial and numerical experimentation. For instance, I did not utilize a mathematical model to assess the reaction kinetics of free fatty acids, a factor contributing to temporary insulin resistance. Should you choose to experiment with these methods on your own, please be aware that you do so at your own risk and assume full liability for any consequences.
 
+
 ### PREFACE
 
 This document serves to delineate the features of autoISF along with their corresponding settings. Specific tuning guidance is provided in the "How-to-..." guides currently in development or planning stages. These tuning recommendations are individualized and contingent upon your intended usage scenario for autoISF, such as testing, fine-tuning AAPS, adhering to a low-carb diet, engaging in extensive endurance exercise, or implementing a full loop with no carb announcements and manually triggered boluses.

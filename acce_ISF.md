@@ -3,7 +3,7 @@ This represents the latest addition to autoISF and has been in operation since l
 
 For changes in variables like glucose or delta to occur, there must first be an acceleration. Therefore, acceleration recognizes such changes early and is employed by autoISF to take preemptive action. Glucose and delta, its first derivative, play a significant role in AAPS in determining the required insulin. However, acceleration, its second derivative, has not been considered until now. One reason for this omission might be its difficulty in extraction from glucose history, especially since delta needs to be averaged to provide a reliable signal. In autoISF, a best-fit algorithm is utilized to determine the parabola that best matches the glucose data.
 
-Once the formula for the parabola is known, determining the acceleration becomes straightforward. In cases where the fit has poor correlation, indicating significant deviation from glucose readings, there is no contribution from acceleration, and acce_ISF = 1.
+Once the formula for the parabola is known, determining the acceleration becomes straightforward. In cases where the fit has poor correlation, indicating significant deviation from glucose readings, there is no contribution from acceleration, and `acce_ISF` = 1.
 
 Otherwise, acce_ISF is calculated as follows:
 
